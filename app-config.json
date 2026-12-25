@@ -2,7 +2,7 @@
   "latestVersion": "1.0.0",
   "minimumRequiredVersion": "1.0.0",
   "forceUpdateEnabled": false,
-  "updateUrl": "itms-apps://itunes.apple.com/app/idYOUR_APP_ID",
+  "updateUrl": "itms-apps://itunes.apple.com/app/id6852088674",
   "messages": {
     "optional": "A new version is available. We recommend updating to get the latest features and fixes.",
     "forced": "You need to update to the latest version to continue using the app. Please go to the App Store to update."
